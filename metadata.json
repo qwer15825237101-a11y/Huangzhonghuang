@@ -1,0 +1,6 @@
+{
+  "name": "Household Budgeting Assistant",
+  "description": "A clean, minimalist personal finance manager with automated category-based fixed/discretionary classification and Gemini-driven monthly budgeting summaries.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
